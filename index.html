@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bed & Mortality</title>
+  <link rel="stylesheet" type="text/css" href="./style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <h1>Hospital Beds and Under-5 Mortality</h1>
+      <p class="subtitle">
+        Each bubble is a country. Position shows hospital beds and under-5 mortality,
+        size represents population.
+      </p>
+    </header>
+
+    <section id="controls">
+      <!-- Slider year -->
+      <div class="control-group">
+        <label for="year-slider">
+          Year:
+          <span id="year-label"></span>
+        </label>
+        <input type="range" id="year-slider" />
+      </div>
+
+      <!-- Slider min population -->
+      <div class="control-group">
+        <label for="minpop-slider">
+          Min population:
+          <span id="minpop-label"></span>
+        </label>
+        <input type="range" id="minpop-slider" />
+      </div>
+
+      <!-- Slider max population -->
+      <div class="control-group">
+        <label for="maxpop-slider">
+          Max population:
+          <span id="maxpop-label"></span>
+        </label>
+        <input type="range" id="maxpop-slider" />
+      </div>
+
+      <!-- Search -->
+      <div class="control-group control-search">
+        <label for="search-input">Search country:</label>
+        <input type="text" id="search-input" placeholder="Type a country name..." />
+      </div>
+    </section>
+
+    <main class="chart-card">
+      <div class="bubble"></div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
